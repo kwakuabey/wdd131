@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Product review confirmation page.">
+    <meta name="author" content="Bright Abbey">
+    <title>Review Confirmation | Product Review</title>
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/review.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Product Review</h1>
+    </header>
+
+    <main>
+        <section class="confirmation">
+            <h2>Thank You for Your Review!</h2>
+
+            <p>Your product review has been successfully submitted.</p>
+
+            <h3>Review Details</h3>
+
+            <p>
+                <strong>Product Name:</strong>
+                <span id="productName"></span>
+            </p>
+
+            <p>
+                <strong>Overall Rating:</strong>
+                <span id="rating"></span>
+            </p>
+
+            <p>
+                <strong>Date of Installation:</strong>
+                <span id="installationDate"></span>
+            </p>
+
+            <p>
+                <strong>Features Selected:</strong>
+                <span id="features"></span>
+            </p>
+
+            <p>
+                <strong>Written Review:</strong>
+                <span id="writtenReview"></span>
+            </p>
+
+            <p>
+                <strong>Your Name:</strong>
+                <span id="reviewerName"></span>
+            </p>
+
+            <h3>Review Statistics</h3>
+
+            <p>
+                You have completed
+                <strong id="reviewCounter">0</strong>
+                product reviews.
+            </p>
+
+            <a href="form.html" class="review-link">Submit Another Review</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Bright Abbey</p>
+        <p>Last Modified: <span id="lastModified"></span></p>
+    </footer>
+</body>
+</html>

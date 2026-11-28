@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Submit a product review by sharing your rating, installation date, and useful product features.">
+    <meta name="author" content="Bright Abbey">
+
+    <title>Product Review Form</title>
+
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/form.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Product Review</h1>
+    </header>
+
+    <main>
+        <form action="review.html" method="get">
+
+            <fieldset>
+                <legend>Product Information</legend>
+
+                <label for="productName">
+                    Product Name <span class="required">*</span>
+                </label>
+
+                <select id="productName" name="productName" required>
+                    <option value="" disabled selected>
+                        Select a Product ...
+                    </option>
+                </select>
+
+                <p id="ratingLabel">
+                    Overall Rating <span class="required">*</span>
+                </p>
+
+                <div class="rating-options" role="group" aria-labelledby="ratingLabel">
+
+                    <label for="rating1">
+                        <span>★</span>
+                        <input type="radio" id="rating1" name="rating" value="1" required>
+                    </label>
+
+                    <label for="rating2">
+                        <span>★★</span>
+                        <input type="radio" id="rating2" name="rating" value="2">
+                    </label>
+
+                    <label for="rating3">
+                        <span>★★★</span>
+                        <input type="radio" id="rating3" name="rating" value="3">
+                    </label>
+
+                    <label for="rating4">
+                        <span>★★★★</span>
+                        <input type="radio" id="rating4" name="rating" value="4">
+                    </label>
+
+                    <label for="rating5">
+                        <span>★★★★★</span>
+                        <input type="radio" id="rating5" name="rating" value="5">
+                    </label>
+
+                </div>
+
+                <label for="installationDate">
+                    Date of Installation <span class="required">*</span>
+                </label>
+
+                <input
+                    type="date"
+                    id="installationDate"
+                    name="installationDate"
+                    required
+                >
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Product Features</legend>
+
+                <p>Which features did you find useful in the product?</p>
+                <p><em>(Check all that apply)</em></p>
+
+                <label for="durability">
+                    <input
+                        type="checkbox"
+                        id="durability"
+                        name="features"
+                        value="Durability"
+                    >
+                    Durability
+                </label>
+
+                <label for="easeOfUse">
+                    <input
+                        type="checkbox"
+                        id="easeOfUse"
+                        name="features"
+                        value="Ease of Use"
+                    >
+                    Ease of Use
+                </label>
+
+                <label for="performance">
+                    <input
+                        type="checkbox"
+                        id="performance"
+                        name="features"
+                        value="Performance"
+                    >
+                    Performance
+                </label>
+
+                <label for="design">
+                    <input
+                        type="checkbox"
+                        id="design"
+                        name="features"
+                        value="Design"
+                    >
+                    Design
+                </label>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Additional Information</legend>
+
+                <label for="writtenReview">
+                    Written Review <span class="optional">(Optional)</span>
+                </label>
+
+                <textarea
+                    id="writtenReview"
+                    name="writtenReview"
+                    rows="5"
+                ></textarea>
+
+                <label for="userName">
+                    Your Name <span class="optional">(Optional)</span>
+                </label>
+
+                <input
+                    type="text"
+                    id="userName"
+                    name="userName"
+                    autocomplete="name"
+                >
+
+            </fieldset>
+
+            <input type="submit" value="Post Review">
+
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Bright Abbey</p>
+        <p>Last Modified: <span id="lastModified"></span></p>
+    </footer>
+
+</body>
+</html>
