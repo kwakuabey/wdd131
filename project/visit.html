@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Plan your visit to Ghana. Share your interests and discover the attractions, culture, wildlife and experiences you would like to explore.">
+
+    <meta name="author" content="Bright Abbey">
+
+    <title>Discover Ghana | Plan Your Visit</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+
+        <a class="site-logo" href="index.html">
+            <img src="images/proudghana-flag.jpg" alt="Ghana national flag" class="ghana-flag">
+            Discover Ghana
+        </a>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">Contact Us</a>
+                </li>
+
+                <li>
+                    <a href="attractions.html">Attractions</a>
+                </li>
+
+                <li>
+                    <a href="visit.html" aria-current="page">Plan Your Visit</a>
+                </li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="page-intro visit-intro">
+
+            <p class="section-label">
+                YOUR GHANA ADVENTURE STARTS HERE
+            </p>
+
+            <h1>Plan Your Visit</h1>
+
+            <p>
+                Every great journey begins with a plan. Tell us what interests
+                you about Ghana and explore the experiences you would love
+                to enjoy during your visit.
+            </p>
+
+        </section>
+
+        <section class="visit-form-section" aria-labelledby="form-heading">
+
+            <div class="form-heading">
+
+                <h2 id="form-heading">
+                    Let's Plan Your Ghana Adventure
+                </h2>
+
+                <p>
+                    Complete the form below to save your travel interests.
+                    Your answers will help you organise the experiences
+                    you would like to discover.
+                </p>
+
+            </div>
+
+            <form id="visit-form">
+
+                <div class="form-field">
+
+                    <label for="visitor-name">
+                        Your name
+                    </label>
+
+                    <input type="text" id="visitor-name" name="visitor-name" autocomplete="name"
+                        placeholder="Enter your full name" required>
+
+                </div>
+
+                <div class="form-field">
+
+                    <label for="visitor-email">
+                        Email address
+                    </label>
+
+                    <input type="email" id="visitor-email" name="visitor-email" autocomplete="email"
+                        placeholder="Enter your email address" required>
+
+                </div>
+
+                <div class="form-field">
+
+                    <label for="visitor-phone">
+                        Phone number (optional)
+                    </label>
+
+                    <input type="tel" id="visitor-phone" name="phone" autocomplete="tel"
+                        placeholder="Enter your phone number">
+
+                </div>
+
+                <div class="form-field">
+
+                    <label for="interest">
+                        What would you most like to explore?
+                    </label>
+
+                    <select id="interest" name="interest" required>
+
+                        <option value="">
+                            Choose an interest
+                        </option>
+
+                        <option value="history">
+                            History and heritage
+                        </option>
+
+                        <option value="nature">
+                            Nature and waterfalls
+                        </option>
+
+                        <option value="wildlife">
+                            Wildlife and national parks
+                        </option>
+
+                        <option value="culture">
+                            Culture and local experiences
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-field">
+
+                    <label for="travel-month">
+                        When are you hoping to visit?
+                    </label>
+
+                    <input type="month" id="travel-month" name="travel-month" required>
+
+                </div>
+
+                <div class="form-field">
+
+                    <label for="message">
+                        What would you like to know about visiting Ghana?
+                    </label>
+
+                    <textarea id="message" name="message" rows="5"
+                        placeholder="Ask about attractions, accommodation, culture, transportation or anything else you would like to know."></textarea>
+
+                </div>
+
+                <button type="submit">
+                    Save My Visit Interests
+                </button>
+
+            </form>
+
+            <p id="form-message" role="status" aria-live="polite"></p>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            &copy; 2026 Bright Abbey | Discover Ghana
+        </p>
+
+        <div class="footer-links">
+            <a href="references.html">References</a>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
