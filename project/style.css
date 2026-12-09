@@ -920,3 +920,72 @@ header nav a:active {
         display: inline-block;
     }
 }
+
+.references-section {
+    max-width: 1100px;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
+}
+
+.references-section > p {
+    text-align: center;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+.reference-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.reference-card {
+    background-color: var(--white-color);
+    border: 1px solid var(--border-color);
+    border-top: 5px solid var(--secondary-color);
+    border-radius: 10px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.reference-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.reference-card p {
+    line-height: 1.7;
+    margin-bottom: 1.2rem;
+}
+
+.reference-card a {
+    color: var(--primary-color);
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.reference-card a:hover,
+.reference-card a:focus {
+    color: var(--accent-color);
+}
+
+.acknowledgement {
+    background-color: var(--white-color);
+    border-left: 5px solid var(--primary-color);
+    padding: 2rem;
+    border-radius: 8px;
+    margin-bottom: 3rem;
+}
+
+.acknowledgement h2 {
+    color: var(--primary-color);
+    text-align: center;
+}
+
+@media screen and (max-width: 750px) {
+    .reference-grid {
+        grid-template-columns: 1fr;
+    }
+}
