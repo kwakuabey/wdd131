@@ -135,3 +135,39 @@ if (visitForm) {
     visitForm.addEventListener("submit", handleVisitForm);
     displaySavedVisit(getSavedVisit());
 }
+
+const menuToggle = document.querySelector(".menu-toggle");
+const mainNavigation = document.querySelector(".main-navigation");
+
+if (menuToggle && mainNavigation) {
+    menuToggle.addEventListener("click", () => {
+        const isExpanded = menuToggle.getAttribute("aria-expanded") === "true";
+
+        menuToggle.setAttribute("aria-expanded", String(!isExpanded));
+
+        menuToggle.setAttribute(
+            "aria-label",
+            isExpanded ? "Open navigation menu" : "Close navigation menu"
+        );
+
+        mainNavigation.classList.toggle("open");
+    });
+
+    const navigationLinks = mainNavigation.querySelectorAll("a");
+
+    navigationLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+            mainNavigation.classList.remove("open");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.setAttribute("aria-label", "Open navigation menu");
+        });
+    });
+
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") {
+            mainNavigation.classList.remove("open");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.setAttribute("aria-label", "Open navigation menu");
+        }
+    });
+}

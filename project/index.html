@@ -4,41 +4,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-        content="Discover Ghana's history, wildlife, food, people, markets, music and beautiful destinations.">
-
+    <meta name="description" content="Discover Ghana's history, wildlife, food, people, markets, music and beautiful destinations.">
     <meta name="author" content="Bright Abbey">
-
     <title>Discover Ghana | Home</title>
-
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 
 <body>
 
-    <header>
+    <header class="site-header">
 
         <a class="site-logo" href="index.html">
             <img src="images/proudghana-flag.jpg" alt="Ghana national flag" class="ghana-flag">
             Discover Ghana
         </a>
 
-        <nav aria-label="Main navigation">
+        <button class="menu-toggle" type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="main-navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="main-navigation" id="main-navigation" aria-label="Main navigation">
             <ul>
-                <li>
-                    <a href="index.html" aria-current="page">Home</a>
-                </li>
-                <li>
-                    <a href="contact.html">Contact Us</a>
-                </li>
-                <li>
-                    <a href="attractions.html">Attractions</a>
-                </li>
-                <li>
-                    <a href="visit.html">Plan Your Visit</a>
-                </li>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="attractions.html">Attractions</a></li>
+                <li><a href="visit.html">Plan Your Visit</a></li>
             </ul>
         </nav>
 
@@ -47,12 +43,9 @@
     <main>
 
         <section class="hero">
-
             <div class="hero-content">
 
-                <p class="hero-label">
-                    WELCOME TO THE GATEWAY OF WEST AFRICA
-                </p>
+                <p class="hero-label">WELCOME TO THE GATEWAY OF WEST AFRICA</p>
 
                 <h1>Discover Ghana</h1>
 
@@ -62,14 +55,10 @@
                     delicious food and unforgettable experiences.
                 </p>
 
-                <a class="button" href="attractions.html">
-                    Explore Ghana
-                </a>
+                <a class="button" href="attractions.html">Explore Ghana</a>
 
             </div>
-
         </section>
-
 
         <section class="welcome">
 
@@ -85,18 +74,13 @@
 
         </section>
 
-
         <section class="featured" aria-labelledby="featured-heading">
 
             <div class="section-heading">
 
-                <p class="section-label">
-                    DISCOVER THE BEAUTY OF GHANA
-                </p>
+                <p class="section-label">DISCOVER THE BEAUTY OF GHANA</p>
 
-                <h2 id="featured-heading">
-                    Explore Ghana
-                </h2>
+                <h2 id="featured-heading">Explore Ghana</h2>
 
                 <p>
                     Discover Ghana's fascinating history, natural
@@ -109,8 +93,11 @@
 
                 <article class="feature-card">
 
-                    <img class="home-card-image" src="images/kwamenkrumahmem.jpg"
-                        alt="Kwame Nkrumah Memorial Park in Accra" loading="lazy" decoding="async">
+                    <img class="home-card-image"
+                        src="images/kwamenkrumahmem.jpg"
+                        alt="Kwame Nkrumah Memorial Park in Accra"
+                        loading="lazy"
+                        decoding="async">
 
                     <div class="feature-card-content">
 
@@ -131,11 +118,13 @@
 
                 </article>
 
-
                 <article class="feature-card">
 
-                    <img class="home-card-image" src="images/pagacrocodilepond.jpg"
-                        alt="Crocodiles at Paga Crocodile Pond" loading="lazy" decoding="async">
+                    <img class="home-card-image"
+                        src="images/pagacrocodilepond.jpg"
+                        alt="Crocodiles at Paga Crocodile Pond"
+                        loading="lazy"
+                        decoding="async">
 
                     <div class="feature-card-content">
 
@@ -156,11 +145,13 @@
 
                 </article>
 
-
                 <article class="feature-card">
 
-                    <img class="home-card-image" src="images/event_kpledjoo-festival.jpg"
-                        alt="Traditional Kpledjoo festival celebration" loading="lazy" decoding="async">
+                    <img class="home-card-image"
+                        src="images/event_kpledjoo-festival.jpg"
+                        alt="Traditional Kpledjoo festival celebration"
+                        loading="lazy"
+                        decoding="async">
 
                     <div class="feature-card-content">
 
@@ -181,11 +172,13 @@
 
                 </article>
 
-
                 <article class="feature-card">
 
-                    <img class="home-card-image" src="images/ghanaian-food.jpg"
-                        alt="A variety of traditional Ghanaian dishes" loading="lazy" decoding="async">
+                    <img class="home-card-image"
+                        src="images/ghanaian-food.jpg"
+                        alt="A variety of traditional Ghanaian dishes"
+                        loading="lazy"
+                        decoding="async">
 
                     <div class="feature-card-content">
 
@@ -210,18 +203,13 @@
 
         </section>
 
-
         <section class="experience-section" aria-labelledby="experience-heading">
 
             <div class="section-heading">
 
-                <p class="section-label">
-                    EXPERIENCE THE GHANAIAN LIFESTYLE
-                </p>
+                <p class="section-label">EXPERIENCE THE GHANAIAN LIFESTYLE</p>
 
-                <h2 id="experience-heading">
-                    Experience Ghana
-                </h2>
+                <h2 id="experience-heading">Experience Ghana</h2>
 
                 <p>
                     Meet the people, explore the markets, enjoy the music
@@ -235,8 +223,11 @@
 
                 <article class="feature-card">
 
-                    <img class="home-card-image" src="images/friendly-ghanaians.jpg"
-                        alt="Ghanaian people sharing a friendly moment" loading="lazy" decoding="async">
+                    <img class="home-card-image"
+                        src="images/friendly-ghanaians.jpg"
+                        alt="Ghanaian people sharing a friendly moment"
+                        loading="lazy"
+                        decoding="async">
 
                     <div class="feature-card-content">
 
@@ -258,11 +249,13 @@
 
                 </article>
 
-
                 <article class="feature-card">
 
-                    <img class="home-card-image" src="images/kejetia-market.jpg" alt="Busy Kejetia Market in Kumasi"
-                        loading="lazy" decoding="async">
+                    <img class="home-card-image"
+                        src="images/kejetia-market.jpg"
+                        alt="Busy Kejetia Market in Kumasi"
+                        loading="lazy"
+                        decoding="async">
 
                     <div class="feature-card-content">
 
@@ -283,11 +276,13 @@
 
                 </article>
 
-
                 <article class="feature-card">
 
-                    <img class="home-card-image" src="images/ghana-music-fest.jpg"
-                        alt="Ghanaian musicians performing traditional music" loading="lazy" decoding="async">
+                    <img class="home-card-image"
+                        src="images/ghana-music-fest.jpg"
+                        alt="Ghanaian musicians performing traditional music"
+                        loading="lazy"
+                        decoding="async">
 
                     <div class="feature-card-content">
 
@@ -308,11 +303,13 @@
 
                 </article>
 
-
                 <article class="feature-card">
 
-                    <img class="home-card-image" src="images/labadi.jpg" alt="Leisure destination at Labadi in Accra"
-                        loading="lazy" decoding="async">
+                    <img class="home-card-image"
+                        src="images/labadi.jpg"
+                        alt="Leisure destination at Labadi in Accra"
+                        loading="lazy"
+                        decoding="async">
 
                     <div class="feature-card-content">
 
@@ -337,14 +334,11 @@
 
         </section>
 
-
         <section class="home-callout">
 
             <div class="callout-content">
 
-                <p class="section-label">
-                    YOUR GHANA ADVENTURE STARTS HERE
-                </p>
+                <p class="section-label">YOUR GHANA ADVENTURE STARTS HERE</p>
 
                 <h2>Start Planning Your Visit</h2>
 
@@ -355,9 +349,7 @@
                     and prepare for an unforgettable journey.
                 </p>
 
-                <a class="button" href="visit.html">
-                    Plan Your Visit
-                </a>
+                <a class="button" href="visit.html">Plan Your Visit</a>
 
             </div>
 
@@ -365,15 +357,12 @@
 
     </main>
 
-
     <footer>
 
         <p>&copy; 2026 Bright Abbey | Discover Ghana</p>
 
         <div class="footer-links">
-
             <a href="references.html">References</a>
-
         </div>
 
     </footer>
